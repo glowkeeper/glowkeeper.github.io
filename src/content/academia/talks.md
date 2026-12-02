@@ -11,7 +11,7 @@ I have presented research, taught technical workshops and spoken to academic, pr
 | [Beyond Cryptocurrencies](https://github.com/glowkeeper/blockchainMeetup/blob/master/presentation/beyondCryptos.md), exploring three software artefacts developed during my PhD | Brighton Blockchain Meetup | 4 June 2019 |
 | [Fake News and Blockchains](https://github.com/glowkeeper/digitalDiscoveryPresentation/blob/master/presentation/digitalDiscovery.md) | University of Sussex Digital Discovery Week | 9 November 2018 |
 | Collaborating Through Blockchains | University of Sussex Informatics PhD Symposium | 3 July 2018 |
-| [Investigating How Blockchain Technology Can Help Communities Collaborate](https://huckle.studio/3MT-of-Steve-Huckle/), a three-minute introduction for a general audience | University of Sussex Three Minute Thesis | 27 June 2018 |
+| Investigating How Blockchain Technology Can Help Communities Collaborate, a three-minute introduction for a general audience | University of Sussex Three Minute Thesis | 27 June 2018 |
 | [Introduction to Blockchain Application Development](https://github.com/glowkeeper/dApp-Development), a three-hour technical overview | Wired Sussex | 19 March 2018 |
 | [Internet of Things and Blockchain Technology](https://github.com/glowkeeper/DaMIS-Presentation) | Smart Summit London, Kensington Olympia | 22 September 2016 |
 | [Internet of Things and Blockchain Technology](https://github.com/glowkeeper/DaMIS-Presentation) | EUSPN 2016, Data Mining on IoT Systems workshop, University of Surrey | 20 September 2016 |
