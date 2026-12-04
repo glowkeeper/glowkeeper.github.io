@@ -59,7 +59,7 @@
 }
 
 img.home {
-  object-position: 100% 5%;
+  object-position: 45% 5%;
 }
 
 img.academia {
@@ -76,6 +76,17 @@ img.writing {
 
 img.coding {
   object-position: 30% 100%;
+}
+
+/* On phones, give the home portrait a square frame so the whole head fits; the page scrolls to show it. */
+@media only screen and (max-width: 767px) {
+  .responsive-landing:has(img.home) {
+    grid-template-rows: auto auto;
+  }
+
+  .home-container:has(img.home) {
+    aspect-ratio: 1;
+  }
 }
 
 @media only screen and (min-width: 768px) {
