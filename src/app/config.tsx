@@ -185,6 +185,13 @@ export const gamesSections: SiteSection = {
       subText: "A daily numerical deduction game: crack three different digits in twenty guesses.",
       endPoint: 'cream-cheese',
       content: 'software/games/cream-cheese.md'
+    },
+    shquidVsOctippo: {
+      id: "software-games-shquid-vs-octippo",
+      title: "shquid vs octippo",
+      subText: "A deliberately ridiculous 2.5D fighting game for web and mobile, starring impossible animal hybrids.",
+      endPoint: 'shquid-vs-octippo',
+      content: 'software/games/shquid-vs-octippo.md'
     }
   }
 }
@@ -353,6 +360,13 @@ export const poetrySections: SiteSection = {
       subText: "A compact celebration and gentle interrogation of Brighton's proudly alternative character.",
       endPoint: 'brighton',
       content: 'writing/poetry/brighton.md'
+    },
+    cryingOnTheBus: {
+      id: "poetry-crying-on-the-bus",
+      title: "crying on the bus",
+      subText: "A poem about a teaching assistant carrying the pain of the children they care for, and the tears saved for the journey home.",
+      endPoint: 'crying-on-the-bus',
+      content: 'writing/poetry/cryingOnTheBus.md'
     },
     difficult: {
       id: "poetry-difficult",
