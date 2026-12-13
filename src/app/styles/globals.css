@@ -9,3 +9,7 @@
 @import "./table.css";
 @import "./Image.css";
 @import "./Landing.css";
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
