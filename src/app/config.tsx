@@ -543,6 +543,13 @@ export const poetrySections: SiteSection = {
       endPoint: 'soup',
       content: 'writing/poetry/soup.md'
     },
+    stickySugaryShite: {
+      id: "poetry-sticky-sugary-shite",
+      title: "sticky sugary shite",
+      subText: "",
+      endPoint: 'sticky-sugary-shite',
+      content: 'writing/poetry/stickySugaryShite.md'
+    },
     thankless: {
       id: "poetry-thankless",
       title: "thankless",
