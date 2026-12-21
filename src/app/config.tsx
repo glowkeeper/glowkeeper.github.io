@@ -277,13 +277,6 @@ export const reportsSections: SiteSection = {
   title: 'reports',
   path: '/writing/reports',
   content: {
-    anotherGreatEscape: {
-      id: "reports-another-great-escape",
-      title: "another great escape",
-      subText: "Three lively days of discovery, music and festival wandering at The Great Escape 2018.",
-      endPoint: 'another-great-escape',
-      content: 'writing/reports/anotherGreatEscape.md'
-    },
     championsOfEurope: {
       id: "reports-champions-of-europe",
       title: "champions of europe",
